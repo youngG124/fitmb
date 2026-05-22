@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  fitmb:
+    image: newyoung124/fitmb:latest
+    container_name: fitmb
+    networks: [infra-net]
+    restart: unless-stopped
+
+networks:
+  infra-net:
+    external: true
